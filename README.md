@@ -38,4 +38,4 @@ The project follows a feature-first layered architecture with the Repository Pat
 
 Developed by **Mostafa Mounir**
 
-GitHub: [mostafaesac-design](https://github.com/mostafaesac-design)
+GitHub: [mostafamunir](https://github.com/mostafamunir)
